@@ -1,6 +1,6 @@
 # Dot Ran Away! · read-along page
 
-Companion page for the picture book *Dot Ran Away!* (A Little Dot of Trouble) by Jian Wang.
+Companion page for the picture book *Dot Ran Away!* (Uh-Oh, Words!) by Jian Wang.
 
 https://littledotbook.github.io/dot/
 
